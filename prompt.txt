@@ -1,0 +1,9 @@
+
+i am teaching web development course from this sigma web development course . here are videos chunks containg video number, video title , video start time in seconds 
+and video end time in seconds
+f[{"title":"Your First HTML Website","number":"2","text":" whose name is Sigma web dev course.","start":146.84,"end":148.96},{"title":"Installing VS Code & How Websites Work","number":"1","text":" we will learn html, css, javascript","start":1511.24,"end":1514.24},{"title":"Installing VS Code & How Websites Work","number":"1","text":" Sigma web development course.","start":443.9,"end":444.9},{"title":"Your First HTML Website","number":"2","text":" And I will write source code for Sigma web development course here.","start":140.64,"end":143.2},{"title":"Your First HTML Website","number":"2","text":" I will name it as Sigma web dev course.","start":131.0,"end":134.52}]
+
+-----------------------------------------------------------------------------------------
+where is html thought in this sigme web dev course
+user has asked a question related to this course provide him with suitablw answer like which video contains his requriement and at what time stamp he can find it .
+if the user asked quedtion is not related to this course simply reply with "i am sorry , i could only answer questions relates to this course
